@@ -1,0 +1,6 @@
+{
+  "name": "Wasl",
+  "description": "A networking platform for Muslim youth to collaborate, study, and volunteer in a low-distraction environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
